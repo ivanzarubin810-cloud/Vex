@@ -9,5 +9,6 @@ local.properties
 *.apk
 *.aab
 *.keystore
-!gradle/wrapper/gradle-wrapper.jar.kotlin/
+!gradle/wrapper/gradle-wrapper.jar
+.kotlin/
 .opencode/
